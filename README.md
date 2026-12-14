@@ -28,7 +28,12 @@ The installer is small and the app opens quickly. It has its own interface; it d
 ## Build on Windows
 
 Prerequisites: [Node 20+](https://nodejs.org), [Rust](https://rustup.rs) (MSVC toolchain), and the Visual Studio C++ Build Tools. WebView2 is already present on Windows 10/11.
-
+```powershell
+winget install Git.Git
+winget install OpenJS.NodeJS.LTS
+winget install Rustlang.Rustup
+winget install Microsoft.VisualStudio.2022.BuildTools --override "--passive --wait --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
+```
 ```powershell
 npm install
 npm run tauri dev      # run in development
